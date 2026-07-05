@@ -21,7 +21,6 @@ function randomNumber(min, max) {
 }
 
 for (let i = 0; i < 30; i++) {
-    // console.log(randomNumber(0, 27));
     const index = randomNumber(0, 26);
     console.log(`The number: ${index} corresponds to the letter: ${alphabet.charAt(index)}`);
 }
