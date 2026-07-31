@@ -16,7 +16,7 @@ for (let r = 0; r < rows; r++) {  // outer loop that tracks the row
         const cell = document.createElement("div"); // creating a new div that will be a cell
         const letter = alphabet.charAt(randomNumber(0, 26)); 
         cell.textContent = letter; // textContent property used to get or change the text inside an HTML element, it reads plain text and ignores HTML tags
-
+        cell.className = 'letters';
         // dataset stores custom data directly on this element so it stays attached
         cell.dataset.row = r; // storing this cell's 'r' value so we can look it up with the dataset 'row'
         cell.dataset.column = c; // storing this cell's 'c' value so we can look it up with the dataset 'column'
@@ -35,6 +35,15 @@ for (let i = 0; i < 30; i++) {
 const index = randomNumber(0, 25);
 console.log(alphabet.charAt(index));
 */
+
+// this function recieves an event when a click happens
+function clickEvent(event) {
+    let clickedCell = event.target;
+    console.log(clickedCell);
+}
+
+// whenever a click happens, run the function clickEvent
+grid.addEventListener("click", clickEvent);
 
 
 
